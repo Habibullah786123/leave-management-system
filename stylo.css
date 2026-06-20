@@ -1,0 +1,66 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #389499cc;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #369297c7;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(0 0 0 / 81%);
+    margin-top: 100px;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 95%;
+    height: 25px;
+    padding: 10px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #162f3061;
+    color: #fff;
+    font-family: emoji;
+    border: none;
+    border-radius: 20px;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: #183335cc;
+}
+
+p {
+    text-align: center;
+    margin-top: 10px;
+}
+h2{
+    text-align: center;
+    font-family: inherit;
+    font-weight: 600;
+    color: #000000b4;
+}
